@@ -12,5 +12,5 @@ jobs:
     steps:
       - run: gh pr comment "$PR_URL" --body "Welcome to ZL's repository!"
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN}}
-          PR_URL: ${{ github.event.pull_request.html_url}}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
